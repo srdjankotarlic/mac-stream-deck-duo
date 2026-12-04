@@ -59,4 +59,4 @@ The purchase includes these two Mac plug-ins only. OBS plug-ins are sold separat
 
 Email kotagimna@gmail.com with the product name, GitHub username, macOS and Stream Deck app versions. Never send passwords or payment details.
 
-Independent products. Not affiliated with Apple or Elgato. Compatible with macOS 13+ and the Stream Deck app 6.6+.
+Independent products. Not affiliated with Apple or Elgato. Requires macOS 13+. Free Porcelain 1.0.1 requires Stream Deck app 6.9+; Meridian 1.0.0 requires 6.6+.
