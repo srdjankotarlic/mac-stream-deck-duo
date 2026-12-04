@@ -1,20 +1,22 @@
 # Porcelain + Meridian for Mac
 
-**Your Mac, in two different moods. Both plug-ins for US$3 once.**
+**Start with Porcelain for free. Add Meridian for a second visual style.**
 
-Arrange windows, control music, launch apps and keep timers and live system gauges beside your work. Choose warm porcelain tiles or midnight-and-gold dials. Both editions are included, version **1.0.0**.
+**[Download Porcelain 1.0.1 — Free](https://github.com/srdjankotarlic/mac-stream-deck-duo/releases/download/free-porcelain-v1.0.1/Porcelain_Free_v1.0.1.zip)** · [Free setup guide](FREE-SETUP.md)
+
+Arrange windows, control music, launch apps and keep timers and live system gauges beside your work. Choose warm porcelain tiles or midnight-and-gold dials. Porcelain is free with all 64 action types. The optional US$3 pair includes Meridian too; both editions share the same functions.
 
 **[Buy the Mac pair for US$3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691791)** · Mac-only · Early access · No subscription
 
-Requires **macOS 13+ and Stream Deck app 6.6+**. These two plug-ins do not run on Windows. [Broadcast Desk + Aurora Live for OBS are a separate US$2 purchase](https://github.com/srdjankotarlic/obs-stream-deck-duo).
+Free Porcelain 1.0.1 requires **macOS 13+ and Stream Deck app 6.9+**. Meridian 1.0.0 requires macOS 13+ and Stream Deck app 6.6+. These two plug-ins do not run on Windows. [Broadcast Desk + Aurora Live for OBS are a separate US$2 purchase](https://github.com/srdjankotarlic/obs-stream-deck-duo).
 
-## Porcelain
+## Porcelain · Free
 
 Warm linen and glazed tiles in cobalt, terracotta, sage and saffron. An ink ripple answers a press, steam rises over Keep Awake, and clocks and gauges keep useful information visible.
 
 ![Porcelain artwork showing example Mac controls](images/porcelain.png)
 
-## Meridian
+## Meridian · Optional second style
 
 Midnight lacquer, gold bezels and watch-style dials. Sweeping hands, live gauges and a lap of light around a pressed key give the same Mac controls a different character.
 
@@ -30,9 +32,9 @@ Each edition includes the **same 64 action types**, with **8 also supporting Str
 
 Dial features require Stream Deck +. Keypad actions include XL layouts. Some controls require macOS **Accessibility or Automation permission**; follow the included guide for the actions you choose.
 
-## What US$3 includes
+## Get both visual styles for US$3 once
 
-- Porcelain **1.0.0** customer ZIP.
+- Porcelain **1.0.1**, also available free above.
 - Meridian **1.0.0** customer ZIP.
 - Installers, user guides, licences and third-party notices.
 - SHA-256 checksums for both ZIPs.
@@ -46,7 +48,7 @@ Automated tests use mocked macOS tools and a simulated Stream Deck host. Both ed
 **[Get Porcelain + Meridian for US$3 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691791)**
 
 1. Pay using a **personal GitHub account**.
-2. After payment verification, the seller **manually sends a read-only invitation** to the Mac-only download repository. Delivery can take time.
+2. For the optional paid pair, after payment verification, the seller **manually sends a read-only invitation** to the Mac-only download repository. Delivery can take time.
 3. Accept the invitation, open Releases, download the ZIPs, and follow the included guide.
 
 [Already bought this Mac pair? Open downloads](https://github.com/protimer-downloads/mac-control-duo-downloads/releases/latest).
